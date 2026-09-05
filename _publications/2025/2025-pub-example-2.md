@@ -14,7 +14,7 @@ cover:          assets/images/covers/rrm.png
 authors:
   - Chenyang Cao
   - Miguel Rogel-García
-  - Mohamed Nabai
+  - Mohamed Nabail
   - Xueqian Wang
   - Nicholas Rhinehart†
 links:

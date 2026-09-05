@@ -8,7 +8,8 @@
             </div>
             <div class="col-6">
                 <div class="text-right text-muted">
-                    {{ site.data.profile.footer_text }}
+                    {%- assign current_year = "now" | date: "%Y" -%}
+                    {{ site.data.profile.footer_text | replace: "%YEAR%", current_year }}
                 </div>
             </div>
         </div>

@@ -1,38 +1,36 @@
-# academic-homepage
+# Chenyang Cao — Academic Homepage
 
-This is a GitHub Pages template for personal academic homepages. The template is based on [the creator's homepage](https://luost.me).
+Source for [sunlighted.github.io](https://sunlighted.github.io/), built with Jekyll and served by GitHub Pages.
 
-Click [here](https://luost.me/academic-homepage/) to see the preview of the template.
+## Where the content lives
 
-| Homepage | Publications | Pub. (Mobile) |
-| -------- | ------------ | ------------- |
-| ![](assets/images/etc/preview_home.png) | ![](assets/images/etc/preview_publications.png) | ![](assets/images/etc/preview_pub_mobile.png) |
+| What | File |
+| --- | --- |
+| Bio, positions, education, experience, awards, service, footer | `_data/profile.yml` |
+| Co-author names → profile links | `_data/authors.yml` |
+| Homepage section toggles, number of news items | `_data/display.yml` |
+| News items (one file each) | `_news/YYYY-newsN.md` |
+| Publications (one file each, grouped by year) | `_publications/YYYY/*.md` |
+| Cover images, CV, portrait | `assets/` |
 
- ```geojson
-{
-  "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "id": 1,
-      "properties": {
-        "ID": 0
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-              [-77.4286, 39.0481],
-              [-77.2085, 39.0481],
-              [-77.2085, 38.9343],
-              [-77.4286, 38.9343],
-              [-77.4286, 39.0481]
-          ]
-        ]
-      }
-    }
-  ]
-}
+Adding a publication means dropping a new Markdown file into `_publications/<year>/` with the
+same front matter as its neighbours (`title`, `date`, `pub`, `pub_date`, `abstract`, `cover`,
+`authors`, `links`). Two things to watch for:
+
+- **Quote any title containing a colon** (`title: "AM-FMT: ..."`), otherwise the YAML front matter fails to parse.
+- Author names must match the keys in `_data/authors.yml` exactly for the link to render; a
+  trailing `†` marks the corresponding author and is stripped before the lookup.
+
+The homepage lists every publication with `selected: true`; `publications.html` lists all of them,
+grouped by the year in `date`.
+
+## Running locally
+
+```bash
+bundle install
+bundle exec jekyll serve
 ```
 
-<a href="https://clustrmaps.com/site/1c6uh"  title="ClustrMaps"><img src="//www.clustrmaps.com/map_v2.png?d=AWIqlaZ1XbREzDsTnZjnkzhvFs9NxNFuWHtE4LThHqA&cl=ffffff" /></a>
+## Credits
+
+Built from [luost26/academic-homepage](https://github.com/luost26/academic-homepage).

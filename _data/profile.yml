@@ -14,7 +14,7 @@ resume: assets/cv/chenyangcao_cv.pdf
 linkedin: chenyang-cao-87b522309
 
 short_bio: >-
-  I am Chenyang Cao (pronounced as Chan-young Tsao in English), a first-year PhD student at the University of Toronto (UofT) advised by Prof. <a href="https://leaf.utias.utoronto.ca/author/nicholas-rhinehart/">Nicholas Rhinehart</a>. I used to study at Tsinghua University, advised by Prof. <a href="https://scholar.google.com/citations?user=h9dN_ykAAAAJ&hl=en&oi=ao">Xueqian Wang</a>. I received my B.E. degree in mathematics from Fudan University, and I am lucky to work under the supervision of Prof. Zhenyun Qin and Prof. <a href="https://hmshan.io/">Hongming Shan</a>. My research interests are reinforcement learning, robotics, continuous learning and motion planning. I am also interested in VLA and multimodal perception.
+  I am Chenyang Cao (pronounced as Chan-young Tsao in English), a second year PhD student at the University of Toronto (UofT) advised by Prof. <a href="https://leaf.utias.utoronto.ca/author/nicholas-rhinehart/">Nicholas Rhinehart</a>. I used to study at Tsinghua University, advised by Prof. <a href="https://scholar.google.com/citations?user=h9dN_ykAAAAJ&hl=en&oi=ao">Xueqian Wang</a>. I received my B.E. degree in mathematics from Fudan University, and I am lucky to work under the supervision of Prof. Zhenyun Qin and Prof. <a href="https://hmshan.io/">Hongming Shan</a>. My research interests are reinforcement learning, robotics, continual learning and motion planning. I am also interested in VLA and multimodal perception.
 
 show_portrait: true
 portrait_url: assets/images/photos/profile.jpg
@@ -52,12 +52,16 @@ awards:
   date: 2019-2022
 
 service:
+- name: Reviewer of <a href="https://iclr.cc/Conferences/2026">ICLR 2026</a>
+- name: Reviewer of <a href="https://2026.ieee-icra.org/">ICRA 2026</a>
+- name: Reviewer of <a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a>
+- name: Reviewer of <a href="https://2026.corl.org/">CoRL 2026</a>
+- name: Reviewer of <a href="https://iclr.cc/Conferences/2025">ICLR 2025</a>
 - name: Reviewer of <a href="https://2024.ieee-icra.org/">ICRA 2024</a>
-- name: Reviewer of <a href="https://iclr.cc/">ICLR 2025</a>
-- name: Reviewer of <a href="https://iclr.cc/">ICLR 2026</a>
 - name: Reviewer of <a href="https://www.ieee-ras.org/publications/ra-l">RA-L</a>
+- name: Reviewer of <a href="https://jmlr.org/tmlr/">TMLR</a>
 
 # Feel free to replace the footer text if you would like to, but I will greatly appreciate it 
 # if you keep the link to the template so that more people can benefit from it. Thanks!
 footer_text: >-
-  Copyright © 2025 <a href="https://github.com/Sunlighted" target="_blank">Chenyang Cao</a>. All Rights Reserved.
+  Copyright © %YEAR% <a href="https://github.com/Sunlighted" target="_blank">Chenyang Cao</a>. All Rights Reserved.
