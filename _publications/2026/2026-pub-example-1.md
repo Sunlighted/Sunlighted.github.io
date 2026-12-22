@@ -1,5 +1,5 @@
 ---
-title:          QPILOTS：Efficient Test-Time Q-Steering for Flow Policies
+title:          "QPILOTS: Efficient Test-Time Q-Steering for Flow Policies"
 date:           2026-06-11 00:01:00 +0800
 selected:       true
 pub:            "arXiv"

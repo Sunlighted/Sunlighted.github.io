@@ -1,7 +1,7 @@
 ---
 title:          "Push-Wiper: Toward General-Purpose Robotic Cleaning across Varied Stains and Surfaces with Segmented Pushing Trajectories"
 date:           2026-08-01 00:01:00 +0800
-selected:       true
+selected:       false
 pub:            "IROS"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'

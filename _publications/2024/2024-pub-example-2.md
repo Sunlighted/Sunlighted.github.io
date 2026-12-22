@@ -1,7 +1,7 @@
 ---
 title:          A Wristband Haptic Feedback System for Robotic Arm Teleoperation
 date:           2024-12-17 00:01:00 +0800
-selected:       true
+selected:       false
 pub:            "ROBIO"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'

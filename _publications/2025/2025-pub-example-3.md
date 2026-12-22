@@ -1,7 +1,7 @@
 ---
 title:          "AM-FMT: Assisting Metric Fast Marching Tree for Motion Planning in Complex Environments"
 date:           2025-12-01 00:01:00 +0800
-selected:       true
+selected:       false
 pub:            "ROBIO"
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'

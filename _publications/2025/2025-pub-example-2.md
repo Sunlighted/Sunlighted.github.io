@@ -1,5 +1,5 @@
 ---
-title:          Residual Reward Models for Preference-based Reinforcement Learning
+title:          "Residual Reward Models: Leveraging Prior Knowledge for Efficient Preference-based Reinforcement Learning in Robotics"
 date:           2025-07-16 00:01:00 +0800
 selected:       true
 pub:            "arXiv"
